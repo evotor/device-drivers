@@ -13,9 +13,7 @@ public enum CashlessMethod {
     BANK_TRANSFER,
     BLUETOOTH,
     SBP_QR,
-    DIGITAL_RUB,
-    VZHUH,
-    VOLNA;
+    DIGITAL_RUB;
 
     public static CashlessMethod readFrom(Parcel parcel) {
         int cashlessOrdinal = parcel.readInt();
