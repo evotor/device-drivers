@@ -12,14 +12,14 @@ interface IScalesDriverService {
 	*
     * @param instanceId    - номер экзмпляра драйвера
 	*/
-    Weight getWeight(int instanceId) = 1;
+    Weight getWeight(int instanceId) = 0;
 
 	/**
 	* Обнулить показания весов
 	*
     * @param instanceId    - номер экзмпляра драйвера
 	*/
-    void zero(int instanceId) = 2;
+    void zero(int instanceId) = 1;
 
 	/**
 	* Какие команды умеет этот экземпляр.
@@ -29,6 +29,6 @@ interface IScalesDriverService {
 	*
     * @param instanceId    - номер экзмпляра драйвера
 	*/
-    CapabilityResult getCapabilities(int instanceId) = 3;
+    CapabilityResult getCapabilities(int instanceId) = 2;
 
 }
